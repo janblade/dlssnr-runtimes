@@ -29,6 +29,22 @@ and Neural Rendering does not run without it.
 
 Do not use it in online games with anti-cheat.
 
+## Kernel files: wilsjo2's nvfp4 folder
+
+A backup copy of the `nvfp4` folder from wilsjo2's OptiScaler NR v0.10.3.3. OptiScaler-F5 needs it for the kernel sets
+NVFP4 (RTX 50), NVFP4 A+B (RTX 50), INT8 (RTX 30+) and FP8 (RTX 30+). INT8 (RTX 20) does not need it.
+
+| File | Size | SHA-256 of the zip |
+|---|---|---|
+| [wilsjo2-nvfp4-v0.10.3.3.zip](https://github.com/janblade/dlssnr-runtimes/releases/download/nvfp4-v0.10.3.3/wilsjo2-nvfp4-v0.10.3.3.zip) | 988 MB, 1.8 GB unpacked | `4973914B11EAC62BCDE1557E1B732A20B1BCD52605409377A2CFAFFD0CA96B1C` |
+| [wilsjo2-source-v0.10.3.3.zip](https://github.com/janblade/dlssnr-runtimes/releases/download/nvfp4-v0.10.3.3/wilsjo2-source-v0.10.3.3.zip) | 46 MB | `92D1C3D710845E895879B07461BF22C23199256981B651AB8999647C3B2ABF5F` |
+
+Close the game and unzip the first file into the folder with the game's .exe. The files go to `OptiScaler\nvfp4`.
+
+Made by wilsjo2 ([OptiScaler-DLSSNR-PreSR-Multipass](https://github.com/wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass),
+GPL-3.0), files unchanged. Please get it from there while it is up. It also holds network weights converted from
+NVIDIA's model, which remain under NVIDIA's copyright.
+
 ## Good to know
 
 - Only "310.9.16 NVIDIA" is NVIDIA's unchanged, signed file. All others are modified, so Windows shows no valid NVIDIA
